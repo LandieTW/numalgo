@@ -45,5 +45,5 @@ end program test_svd
 
 
 ! Run in the CMD: 
-! gfortran -Wall -Wextra -fcheck=all -g slae06_svd.f90 slae06_svd_tests.f90 -o svd_test
+! gfortran -Wall -fcheck=all -g slae06_svd.f90 slae06_svd_tests.f90 -o svd_test
 
