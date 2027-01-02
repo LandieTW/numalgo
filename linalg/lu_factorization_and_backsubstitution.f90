@@ -147,7 +147,8 @@ contains
         ! Back substitution: Solve U.x = y
         do p = n_rows, 1, -1
             if (p < n_rows) then
-                b(p) = (b(p) - dot_product(A(p, p+1:n_rows), b(p+1:n_rows))) / A(p, p)
+                b(p) = (b(p) \
+                - dot_product(A(p, p+1:n_rows), b(p+1:n_rows))) / A(p, p)
             else
                 b(p) = b(p) / A(p, p)
             end if
